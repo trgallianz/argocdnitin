@@ -6,7 +6,7 @@ metadata:
   annotations:
     kubernetes.io/change-cause: "image tag updating to caddynline-perl for nginx"
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: nginx
@@ -18,3 +18,5 @@ spec:
       containers:
       - name: c1
         image: nginxdemos/hello
+      - name: c2
+        image: redis
